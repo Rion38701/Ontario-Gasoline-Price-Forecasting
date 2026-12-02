@@ -1,0 +1,13 @@
+{
+  "method": "prospective-only refit on all historically labeled Section 02 observations",
+  "model": "us_linear",
+  "rows": 19294,
+  "latest_labeled_target_week": "2026-11-30",
+  "input_digest": "6f37aca8b10d496ead18ac841dfab30f540cb318606182c5ca55953f9addb231",
+  "source_files": [
+    "02 Pre-Processing\\Section_02_Preprocessing_Feature_Engineering\\02_Preprocessing\\data\\model_ready\\cross_regional_matched_train.csv",
+    "02 Pre-Processing\\Section_02_Preprocessing_Feature_Engineering\\02_Preprocessing\\data\\model_ready\\cross_regional_matched_validation.csv",
+    "02 Pre-Processing\\Section_02_Preprocessing_Feature_Engineering\\02_Preprocessing\\data\\model_ready\\cross_regional_matched_test.csv"
+  ],
+  "not_valid_as_new_historical_holdout_evidence": true
+}

@@ -1,0 +1,13 @@
+{
+  "method": "prospective-only refit on all historically labeled Section 02 observations",
+  "model": "on_linear",
+  "rows": 19294,
+  "latest_labeled_target_week": "2026-11-30",
+  "input_digest": "6973297e381cfa01e742125bd6f35f5c2566b0a18a029b2cc33a655220140965",
+  "source_files": [
+    "02 Pre-Processing\\Section_02_Preprocessing_Feature_Engineering\\02_Preprocessing\\data\\model_ready\\ontario_only_matched_train.csv",
+    "02 Pre-Processing\\Section_02_Preprocessing_Feature_Engineering\\02_Preprocessing\\data\\model_ready\\ontario_only_matched_validation.csv",
+    "02 Pre-Processing\\Section_02_Preprocessing_Feature_Engineering\\02_Preprocessing\\data\\model_ready\\ontario_only_matched_test.csv"
+  ],
+  "not_valid_as_new_historical_holdout_evidence": true
+}

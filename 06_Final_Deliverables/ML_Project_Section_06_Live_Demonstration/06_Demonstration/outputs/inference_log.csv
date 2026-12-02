@@ -1,0 +1,8 @@
+generated_at_utc,mode,market,model,origin_week,target_week,prediction_cents_per_litre,prediction_CAD_per_litre,reference_actual_cents_per_litre,absolute_error_cents_per_litre,history_refit_for_future_only,forecast_is_new_inference
+2026-12-01T22:48:15.895171+00:00,latest,Toronto East/Est,on_linear,2026-11-30,2026-12-07,146.1751084393042,1.4617510843930421,,,True,True
+2026-12-01T22:49:48.810813+00:00,historical,Toronto East/Est,on_linear,2026-11-02,2026-11-09,176.7617732838693,1.767617732838693,162.8,13.961773283869292,False,True
+2026-12-01T22:50:22.482098+00:00,historical,Toronto East/Est,on_linear,2026-11-23,2026-11-30,145.29533239045298,1.4529533239045298,147.5,2.204667609547016,False,True
+2026-12-01T22:50:50.945436+00:00,historical,Toronto East/Est,news_hybrid,2026-11-23,2026-11-30,153.0215600919469,1.530215600919469,147.5,5.5215600919468955,False,True
+2026-12-01T22:51:09.661147+00:00,latest,Toronto East/Est,on_linear,2026-11-30,2026-12-07,146.1751084393042,1.4617510843930421,,,True,True
+2026-12-01T22:51:48.764361+00:00,historical,Toronto East/Est,on_linear,2025-03-31,2025-04-07,156.14601524805505,1.5614601524805505,127.3,28.846015248055053,False,True
+2026-12-01T22:54:19.322089+00:00,latest,Toronto East/Est,us_linear,2026-11-30,2026-12-07,145.77347436471607,1.4577347436471606,,,True,True
