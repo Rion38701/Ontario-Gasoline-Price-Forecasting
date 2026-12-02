@@ -1,0 +1,15 @@
+{
+  "ontario_observations": 26428,
+  "ontario_markets": 17,
+  "ontario_cities": 14,
+  "ontario_first": "1990-01-03",
+  "ontario_last": "2026-11-30",
+  "eia_observations": 10908,
+  "eia_regions": 6,
+  "eia_first": "1990-08-20",
+  "eia_last": "2026-11-30",
+  "primary_ontario_market": "Ottawa",
+  "common_weeks": 1888,
+  "usable_weekly_change_pairs": 1886,
+  "contemporaneous_weekly_change_correlation": 0.4670189485138435
+}

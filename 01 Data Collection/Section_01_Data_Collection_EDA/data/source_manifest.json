@@ -1,0 +1,19 @@
+{
+  "project": "News-Augmented Hybrid Machine Learning Framework for Regional Gasoline Price Forecasting",
+  "cutoff_date": "2026-11-30",
+  "retrieved_at_utc": "2026-12-01T18:33:17.142125+00:00",
+  "files": [
+    {
+      "relative_path": "data/raw/ontario/fueltypesall.csv",
+      "sha256": "c1681c131eca28ad8f766221da3796be0c24df755ecbfcf8431d6bf4d92e46b7",
+      "bytes": 1572346,
+      "official_source": "https://ontario.ca/v1/files/fuel-prices/fueltypesall.csv"
+    },
+    {
+      "relative_path": "data/raw/eia/pswrgvwall.xls",
+      "sha256": "911e85e9508cc6be341ee102a92a2f1b1388de9e1547e4d2f855cf1cfbf1f151",
+      "bytes": 7543808,
+      "official_source": "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls"
+    }
+  ]
+}

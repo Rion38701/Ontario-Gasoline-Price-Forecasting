@@ -1,0 +1,47 @@
+{
+  "ontario": {
+    "raw_rows": 11476,
+    "fuel_type_counts": {
+      "Regular Unleaded Gasoline": 1927,
+      "Diesel": 1927,
+      "Mid-Grade Gasoline": 1927,
+      "Premium Gasoline": 1927,
+      "Auto Propane": 1927,
+      "Compressed Natural Gas": 1839
+    },
+    "regular_rows_before_date_validation": 1927,
+    "invalid_regular_dates": 0,
+    "invalid_or_missing_market_prices": 8258,
+    "duplicated_date_market_rows_averaged": 0,
+    "retained_market_observations": 26428,
+    "retained_markets": 17,
+    "date_start": "1990-01-03",
+    "date_end": "2026-11-30"
+  },
+  "eia": {
+    "United States": {
+      "raw_rows": 1894,
+      "valid_rows": 1888
+    },
+    "East Coast (PADD 1)": {
+      "raw_rows": 1894,
+      "valid_rows": 1804
+    },
+    "Midwest (PADD 2)": {
+      "raw_rows": 1894,
+      "valid_rows": 1804
+    },
+    "Gulf Coast (PADD 3)": {
+      "raw_rows": 1894,
+      "valid_rows": 1804
+    },
+    "Rocky Mountain (PADD 4)": {
+      "raw_rows": 1894,
+      "valid_rows": 1804
+    },
+    "West Coast (PADD 5)": {
+      "raw_rows": 1894,
+      "valid_rows": 1804
+    }
+  }
+}

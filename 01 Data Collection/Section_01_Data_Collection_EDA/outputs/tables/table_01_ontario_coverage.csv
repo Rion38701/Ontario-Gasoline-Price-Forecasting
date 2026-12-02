@@ -1,0 +1,18 @@
+Market,Market_Type,count,min,max
+Kenora,City,348,2020-04-06,2026-11-30
+London,City,1927,1990-01-03,2026-11-30
+North Bay,City,1922,1990-01-03,2026-11-30
+Northern Average/Moyenne du nord de l'Ontario,Aggregate,1927,1990-01-03,2026-11-30
+Ontario Average/Moyenne provinciale,Aggregate,1927,1990-01-03,2026-11-30
+Ottawa,City,1927,1990-01-03,2026-11-30
+Parry Sound,City,348,2020-04-06,2026-11-30
+Peterborough,City,348,2020-04-06,2026-11-30
+Sault Saint Marie,City,1927,1990-01-03,2026-11-30
+Southern Average/Moyenne du sud de l'Ontario,Aggregate,1927,1990-01-03,2026-11-30
+St. Catharine's,City,348,2020-04-06,2026-11-30
+Sudbury,City,1927,1990-01-03,2026-11-30
+Thunder Bay,City,1922,1990-01-03,2026-11-30
+Timmins,City,1922,1990-01-03,2026-11-30
+Toronto East/Est,City,1927,1990-01-03,2026-11-30
+Toronto West/Ouest,City,1927,1990-01-03,2026-11-30
+Windsor,City,1927,1990-01-03,2026-11-30
