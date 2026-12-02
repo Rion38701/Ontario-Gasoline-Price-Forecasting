@@ -1,0 +1,97 @@
+{
+  "authors": [
+    "Rion Rodrigues",
+    "Daud Adhami"
+  ],
+  "course": "MENG-4040-0NA",
+  "section": "02 \u2014 Data Preprocessing and Feature Engineering",
+  "research_cutoff": "2026-11-30",
+  "data_sources": [
+    {
+      "path_relative_to_project": "02_Preprocessing/data/source_snapshots/ontario_input_snapshot.csv",
+      "sha256": "e1af034d3cce840c19bed46e88ca3150e5a295d9950b02b64b24362c28560228"
+    },
+    {
+      "path_relative_to_project": "02_Preprocessing/data/source_snapshots/eia_input_snapshot.csv",
+      "sha256": "de17d484e3a46fd392d5f060a14c21529fdf6317e2881f150d4961e590384191"
+    }
+  ],
+  "partition_boundaries": {
+    "matched": {
+      "train_end_target_week": "2016-07-25",
+      "validation_end_target_week": "2021-09-20"
+    },
+    "full_ontario_only": {
+      "train_end_target_week": "2015-11-16",
+      "validation_end_target_week": "2021-05-17"
+    }
+  },
+  "model_features": {
+    "ontario_only": [
+      "Price_current",
+      "Price_lag_1",
+      "Price_lag_2",
+      "Price_lag_4",
+      "Price_lag_8",
+      "Trailing_mean_4",
+      "Trailing_mean_8",
+      "Trailing_std_4",
+      "Change_1wk",
+      "Change_4wk",
+      "Week_sin",
+      "Week_cos"
+    ],
+    "cross_regional": [
+      "Price_current",
+      "Price_lag_1",
+      "Price_lag_2",
+      "Price_lag_4",
+      "Price_lag_8",
+      "Trailing_mean_4",
+      "Trailing_mean_8",
+      "Trailing_std_4",
+      "Change_1wk",
+      "Change_4wk",
+      "Week_sin",
+      "Week_cos",
+      "EIA_US_lag_1",
+      "EIA_US_change_1wk_lag_1",
+      "EIA_US_change_4wk_lag_1",
+      "EIA_East_Coast_lag_1",
+      "EIA_East_Coast_change_1wk_lag_1",
+      "EIA_East_Coast_change_4wk_lag_1",
+      "EIA_Midwest_lag_1",
+      "EIA_Midwest_change_1wk_lag_1",
+      "EIA_Midwest_change_4wk_lag_1",
+      "EIA_Gulf_Coast_lag_1",
+      "EIA_Gulf_Coast_change_1wk_lag_1",
+      "EIA_Gulf_Coast_change_4wk_lag_1",
+      "EIA_Rocky_Mountain_lag_1",
+      "EIA_Rocky_Mountain_change_1wk_lag_1",
+      "EIA_Rocky_Mountain_change_4wk_lag_1",
+      "EIA_West_Coast_lag_1",
+      "EIA_West_Coast_change_1wk_lag_1",
+      "EIA_West_Coast_change_4wk_lag_1"
+    ],
+    "categorical": [
+      "Market"
+    ]
+  },
+  "observation_counts": {
+    "ontario_full": 20494,
+    "matched": 19294
+  },
+  "imputation": "None; no replacement of missing source values",
+  "eia_release_assumption": "EIA information is lagged by a whole calendar week. A publication timestamp audit remains necessary before claiming fully point-in-time features.",
+  "output_files": [
+    "data\\model_ready\\ontario_only_full_train.csv",
+    "data\\model_ready\\ontario_only_full_validation.csv",
+    "data\\model_ready\\ontario_only_full_test.csv",
+    "data\\model_ready\\ontario_only_matched_train.csv",
+    "data\\model_ready\\ontario_only_matched_validation.csv",
+    "data\\model_ready\\ontario_only_matched_test.csv",
+    "data\\model_ready\\cross_regional_matched_train.csv",
+    "data\\model_ready\\cross_regional_matched_validation.csv",
+    "data\\model_ready\\cross_regional_matched_test.csv"
+  ]
+}

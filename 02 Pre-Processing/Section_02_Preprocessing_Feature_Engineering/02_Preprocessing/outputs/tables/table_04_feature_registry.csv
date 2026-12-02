@@ -1,0 +1,35 @@
+feature,origin,availability,role
+Week_Monday,Ontario calendar,Prediction origin t,identifier
+Target_Week,Ontario calendar,t + 7 days,label timestamp
+Market,Ontario source,Known at t,categorical identifier
+Target_next_week,Ontario source,Observed in following week t + 1,prediction target
+Price_current,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Price_lag_1,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Price_lag_2,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Price_lag_4,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Price_lag_8,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Trailing_mean_4,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Trailing_mean_8,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Trailing_std_4,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Change_1wk,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Change_4wk,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Week_sin,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+Week_cos,Ontario survey,Observed by Ontario origin week t or before,numeric predictor
+EIA_US_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_US_change_1wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_US_change_4wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_East_Coast_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_East_Coast_change_1wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_East_Coast_change_4wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Midwest_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Midwest_change_1wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Midwest_change_4wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Gulf_Coast_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Gulf_Coast_change_1wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Gulf_Coast_change_4wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Rocky_Mountain_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Rocky_Mountain_change_1wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_Rocky_Mountain_change_4wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_West_Coast_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_West_Coast_change_1wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor
+EIA_West_Coast_change_4wk_lag_1,EIA weekly survey,Dated at t-1 or earlier; publication lag requires separate audit,numeric external predictor

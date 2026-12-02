@@ -1,0 +1,16 @@
+[
+  {
+    "source": "Ontario regular gasoline",
+    "original_file_relative_to_project": "01 Data Collection/Section_01_Data_Collection_EDA/data/processed/ontario_regular_gasoline_weekly.csv",
+    "snapshot_relative_to_stage": "data/source_snapshots/ontario_input_snapshot.csv",
+    "sha256_original_and_snapshot": "e1af034d3cce840c19bed46e88ca3150e5a295d9950b02b64b24362c28560228",
+    "snapshot_verified_byte_identical": true
+  },
+  {
+    "source": "EIA U.S. regional gasoline",
+    "original_file_relative_to_project": "01 Data Collection/Section_01_Data_Collection_EDA/data/processed/eia_us_regional_regular_gasoline_weekly.csv",
+    "snapshot_relative_to_stage": "data/source_snapshots/eia_input_snapshot.csv",
+    "sha256_original_and_snapshot": "de17d484e3a46fd392d5f060a14c21529fdf6317e2881f150d4961e590384191",
+    "snapshot_verified_byte_identical": true
+  }
+]

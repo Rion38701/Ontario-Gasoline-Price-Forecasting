@@ -1,0 +1,10 @@
+dataset,split,rows,markets,target_weeks,first_target_week,last_target_week,target_mean_cad_cents_litre
+ontario_only_full,train,13378,10,1342,1990-03-05,2015-11-16,82.68915383465391
+ontario_only_full,validation,3070,14,287,2015-11-23,2021-05-17,113.03618892508145
+ontario_only_full,test,4046,14,289,2021-05-24,2026-11-30,154.32261492832427
+ontario_only_matched,train,12538,10,1258,1992-06-22,2016-07-25,85.68706332748444
+ontario_only_matched,validation,2962,14,269,2016-08-01,2021-09-20,116.65482781904117
+ontario_only_matched,test,3794,14,271,2021-09-27,2026-11-30,155.49449130205588
+cross_regional_matched,train,12538,10,1258,1992-06-22,2016-07-25,85.68706332748444
+cross_regional_matched,validation,2962,14,269,2016-08-01,2021-09-20,116.65482781904117
+cross_regional_matched,test,3794,14,271,2021-09-27,2026-11-30,155.49449130205588
