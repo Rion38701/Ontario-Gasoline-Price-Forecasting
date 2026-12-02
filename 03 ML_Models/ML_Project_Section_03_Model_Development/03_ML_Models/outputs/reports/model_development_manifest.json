@@ -1,0 +1,170 @@
+{
+  "title": "Section 03 \u2014 Machine Learning Model Development",
+  "research_project": "News-Augmented Hybrid Machine Learning Framework for Regional Gasoline Price Forecasting",
+  "researchers": [
+    "Rion Rodrigues",
+    "Daud Adhami"
+  ],
+  "course": "MENG-4040-0NA",
+  "professor": "Weijing Ma",
+  "research_cutoff": "2026-11-30",
+  "environment": {
+    "python": "3.12.4",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2"
+  },
+  "research_rules": {
+    "target": "Ontario regular gasoline price at t+1 in CAD cents/litre",
+    "validation": "Hyperparameters selected using temporally later validation set only",
+    "test": "Final untouched chronological held-out weeks; no test-set selection",
+    "fitting": "Preprocessors fit on training data only during selection; refit on train+validation for holdout",
+    "international_ablation": "Matched Ontario market-weeks in both variant test datasets",
+    "eia_publication_audit": "Conservative one-week lag in Section 02; historical release-time audit outstanding"
+  },
+  "candidate_hyperparameters": {
+    "Linear Regression": [
+      "standard"
+    ],
+    "Random Forest": [
+      "moderate_depth",
+      "greater_depth"
+    ],
+    "Gradient Boosting": [
+      "moderate_regularization",
+      "more_flexible"
+    ],
+    "Neural Network": [
+      "single_hidden_layer",
+      "two_hidden_layers"
+    ]
+  },
+  "configuration": {
+    "random_state": 42,
+    "selection_metric": "MAE",
+    "data_cutoff": "2026-11-30",
+    "max_train_val_model_configs": 7
+  },
+  "data_sources": [
+    {
+      "variant": "ontario_only_matched",
+      "split": "train",
+      "path_relative_to_project": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/ontario_only_matched_train.csv",
+      "sha256": "1494c5f42983a4214ccc1e88ecea7fba967f850a993bdee676f4ebcfeb32a86a",
+      "rows": 12538
+    },
+    {
+      "variant": "ontario_only_matched",
+      "split": "validation",
+      "path_relative_to_project": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/ontario_only_matched_validation.csv",
+      "sha256": "dd428b076215c13dbbaf7a4e9b0ad364271265bf5e2b9f83ef7a2956bbaf777a",
+      "rows": 2962
+    },
+    {
+      "variant": "ontario_only_matched",
+      "split": "test",
+      "path_relative_to_project": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/ontario_only_matched_test.csv",
+      "sha256": "aa3c4ada14eab4a8fc1290fdcc9c91dfad16f353860af496658b7e8c1f368317",
+      "rows": 3794
+    },
+    {
+      "variant": "cross_regional_matched",
+      "split": "train",
+      "path_relative_to_project": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/cross_regional_matched_train.csv",
+      "sha256": "480289a92cd93a92aaf4af54f70611bf33c9fa6f6bb9a8918ffa71b170bfb49f",
+      "rows": 12538
+    },
+    {
+      "variant": "cross_regional_matched",
+      "split": "validation",
+      "path_relative_to_project": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/cross_regional_matched_validation.csv",
+      "sha256": "f52caf8bc914eaa04baed0df567e858a770b1181963dbe0ca10ed4c194c8fa1d",
+      "rows": 2962
+    },
+    {
+      "variant": "cross_regional_matched",
+      "split": "test",
+      "path_relative_to_project": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/cross_regional_matched_test.csv",
+      "sha256": "817749401b810a3d807bc1ed8798c25b3012ca864d370b056fe5724a27760c12",
+      "rows": 3794
+    }
+  ],
+  "selected_models": [
+    {
+      "Variant": "cross_regional_matched",
+      "Family": "Gradient Boosting",
+      "Setting": "moderate_regularization",
+      "MAE": 2.7416105498170227,
+      "RMSE": 3.836975886635603
+    },
+    {
+      "Variant": "cross_regional_matched",
+      "Family": "Linear Regression",
+      "Setting": "standard",
+      "MAE": 2.6112127397172564,
+      "RMSE": 3.7173104427566885
+    },
+    {
+      "Variant": "cross_regional_matched",
+      "Family": "Neural Network",
+      "Setting": "single_hidden_layer",
+      "MAE": 2.833701670002969,
+      "RMSE": 3.9467788310554135
+    },
+    {
+      "Variant": "cross_regional_matched",
+      "Family": "Random Forest",
+      "Setting": "moderate_depth",
+      "MAE": 2.681428522899687,
+      "RMSE": 3.7726089804384464
+    },
+    {
+      "Variant": "ontario_only_matched",
+      "Family": "Gradient Boosting",
+      "Setting": "moderate_regularization",
+      "MAE": 2.6412053794643517,
+      "RMSE": 3.7609613772237735
+    },
+    {
+      "Variant": "ontario_only_matched",
+      "Family": "Linear Regression",
+      "Setting": "standard",
+      "MAE": 2.530359687452357,
+      "RMSE": 3.6763713352278846
+    },
+    {
+      "Variant": "ontario_only_matched",
+      "Family": "Neural Network",
+      "Setting": "single_hidden_layer",
+      "MAE": 2.709515855019296,
+      "RMSE": 3.8593058413964796
+    },
+    {
+      "Variant": "ontario_only_matched",
+      "Family": "Random Forest",
+      "Setting": "moderate_depth",
+      "MAE": 2.7453009522913874,
+      "RMSE": 3.818830614953798
+    }
+  ],
+  "artifacts": [
+    "outputs/tables/table_01_section02_input_audit.csv",
+    "outputs/tables/table_02_validation_candidates.csv",
+    "outputs/tables/table_03_validation_selected_settings.csv",
+    "outputs/tables/table_04_holdout_test_metrics.csv",
+    "outputs/tables/table_05_cross_regional_ablation.csv",
+    "outputs/tables/table_06_city_level_errors.csv",
+    "outputs/predictions/holdout_test_predictions.csv",
+    "outputs/models/ontario_only_matched__gradient_boosting.joblib",
+    "outputs/models/ontario_only_matched__linear_regression.joblib",
+    "outputs/models/ontario_only_matched__neural_network.joblib",
+    "outputs/models/ontario_only_matched__random_forest.joblib",
+    "outputs/models/cross_regional_matched__gradient_boosting.joblib",
+    "outputs/models/cross_regional_matched__linear_regression.joblib",
+    "outputs/models/cross_regional_matched__neural_network.joblib",
+    "outputs/models/cross_regional_matched__random_forest.joblib",
+    "outputs/figures/figure_01_holdout_model_mae.png",
+    "outputs/figures/figure_02_cross_regional_ablation.png",
+    "outputs/figures/figure_03_city_forecasts.png",
+    "outputs/figures/figure_04_regional_error_diagnostics.png"
+  ]
+}

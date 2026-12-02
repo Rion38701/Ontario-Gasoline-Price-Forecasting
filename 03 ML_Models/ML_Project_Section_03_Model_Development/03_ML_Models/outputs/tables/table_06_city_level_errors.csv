@@ -1,0 +1,141 @@
+Variant,Family,Market,Observations,MAE,RMSE,Bias
+cross_regional_matched,Gradient Boosting,Kenora,271,21.50607747,27.42156174,-21.07452256
+cross_regional_matched,Gradient Boosting,London,271,15.33698232,21.06097496,-14.50705864
+cross_regional_matched,Gradient Boosting,North Bay,271,16.4717025,22.40491888,-15.42467591
+cross_regional_matched,Gradient Boosting,Ottawa,271,14.55416781,20.21711248,-13.72532506
+cross_regional_matched,Gradient Boosting,Parry Sound,271,14.42570357,20.49565878,-13.82353336
+cross_regional_matched,Gradient Boosting,Peterborough,271,11.59264489,16.98431154,-9.710433674
+cross_regional_matched,Gradient Boosting,Sault Saint Marie,271,14.18738651,19.71032485,-13.65994334
+cross_regional_matched,Gradient Boosting,St. Catharine's,271,13.90975447,19.64086206,-12.99498528
+cross_regional_matched,Gradient Boosting,Sudbury,271,14.5978365,21.01870826,-13.35315233
+cross_regional_matched,Gradient Boosting,Thunder Bay,271,18.47028762,24.01708785,-17.247174
+cross_regional_matched,Gradient Boosting,Timmins,271,21.05657518,26.51474931,-20.6488845
+cross_regional_matched,Gradient Boosting,Toronto East/Est,271,15.21229643,20.96137125,-14.42148467
+cross_regional_matched,Gradient Boosting,Toronto West/Ouest,271,15.57280457,21.28997566,-14.7797241
+cross_regional_matched,Gradient Boosting,Windsor,271,14.5399487,20.33226211,-13.70656501
+cross_regional_matched,Linear Regression,Kenora,271,2.894723916,4.832091826,-0.5446201256
+cross_regional_matched,Linear Regression,London,271,4.264242343,5.922767336,-0.8489356891
+cross_regional_matched,Linear Regression,North Bay,271,4.963066087,6.550689147,-0.6616268921
+cross_regional_matched,Linear Regression,Ottawa,271,4.359115628,5.994350717,-0.8057590286
+cross_regional_matched,Linear Regression,Parry Sound,271,3.012452315,4.527020024,-0.06482289462
+cross_regional_matched,Linear Regression,Peterborough,271,5.085066391,6.682852408,-0.2209668733
+cross_regional_matched,Linear Regression,Sault Saint Marie,271,3.297818691,5.212104172,-0.1665106093
+cross_regional_matched,Linear Regression,St. Catharine's,271,4.179711551,5.943568186,-0.3659596192
+cross_regional_matched,Linear Regression,Sudbury,271,5.036692277,6.485635814,-0.3456481364
+cross_regional_matched,Linear Regression,Thunder Bay,271,5.220238149,7.532011988,-0.7259971542
+cross_regional_matched,Linear Regression,Timmins,271,2.94354509,4.818758168,-0.6759934533
+cross_regional_matched,Linear Regression,Toronto East/Est,271,4.277353645,5.912739262,-0.814347601
+cross_regional_matched,Linear Regression,Toronto West/Ouest,271,4.293129728,5.921355321,-0.8574167602
+cross_regional_matched,Linear Regression,Windsor,271,4.260077868,5.867440135,-0.779317685
+cross_regional_matched,Neural Network,Kenora,271,6.043483386,8.166636318,-5.211613637
+cross_regional_matched,Neural Network,London,271,6.588910025,8.574724028,-5.466183279
+cross_regional_matched,Neural Network,North Bay,271,6.354924387,8.583586906,-4.741376844
+cross_regional_matched,Neural Network,Ottawa,271,6.272404514,8.269829937,-4.970086023
+cross_regional_matched,Neural Network,Parry Sound,271,4.965271275,6.993529473,-4.054155542
+cross_regional_matched,Neural Network,Peterborough,271,5.822636354,8.044665901,-3.876721717
+cross_regional_matched,Neural Network,Sault Saint Marie,271,4.644274581,7.047116603,-3.648643893
+cross_regional_matched,Neural Network,St. Catharine's,271,5.837540927,7.912132456,-4.310631368
+cross_regional_matched,Neural Network,Sudbury,271,6.435720291,8.458144752,-4.391856622
+cross_regional_matched,Neural Network,Thunder Bay,271,7.069191149,9.6344039,-5.173895367
+cross_regional_matched,Neural Network,Timmins,271,5.796340234,7.869247789,-5.131746017
+cross_regional_matched,Neural Network,Toronto East/Est,271,6.299687052,8.306721205,-5.043571697
+cross_regional_matched,Neural Network,Toronto West/Ouest,271,6.257099048,8.275440073,-4.980037035
+cross_regional_matched,Neural Network,Windsor,271,6.389735121,8.378490073,-5.22292752
+cross_regional_matched,Persistence,Kenora,271,2.41402214,4.9200171,0.007380073801
+cross_regional_matched,Persistence,London,271,4.400369004,6.038129155,-0.04464944649
+cross_regional_matched,Persistence,North Bay,271,5.297416974,6.765530173,0.009594095941
+cross_regional_matched,Persistence,Ottawa,271,4.490774908,6.116326225,-0.01992619926
+cross_regional_matched,Persistence,Parry Sound,271,2.886715867,4.637640799,-0.007749077491
+cross_regional_matched,Persistence,Peterborough,271,5.368265683,6.887777291,0.01180811808
+cross_regional_matched,Persistence,Sault Saint Marie,271,3.132103321,5.266443236,-0.00147601476
+cross_regional_matched,Persistence,St. Catharine's,271,4.359778598,6.081382271,-0.02103321033
+cross_regional_matched,Persistence,Sudbury,271,5.238376384,6.628942467,0.09372693727
+cross_regional_matched,Persistence,Thunder Bay,271,5.602583026,7.798105078,0.01808118081
+cross_regional_matched,Persistence,Timmins,271,2.797416974,4.833848215,-0.04169741697
+cross_regional_matched,Persistence,Toronto East/Est,271,4.411439114,6.033837549,-0.03800738007
+cross_regional_matched,Persistence,Toronto West/Ouest,271,4.445756458,6.055207268,-0.03542435424
+cross_regional_matched,Persistence,Windsor,271,4.362361624,5.990712369,-0.03542435424
+cross_regional_matched,Random Forest,Kenora,271,20.21352271,26.21623484,-19.77847853
+cross_regional_matched,Random Forest,London,271,14.24993365,20.08997171,-13.44687194
+cross_regional_matched,Random Forest,North Bay,271,15.3692228,21.44132813,-14.38068643
+cross_regional_matched,Random Forest,Ottawa,271,13.53604034,19.2675437,-12.64010052
+cross_regional_matched,Random Forest,Parry Sound,271,13.23770727,19.50733865,-12.66345317
+cross_regional_matched,Random Forest,Peterborough,271,11.01648815,16.33414582,-9.123833271
+cross_regional_matched,Random Forest,Sault Saint Marie,271,13.07018415,18.85249442,-12.59990977
+cross_regional_matched,Random Forest,St. Catharine's,271,12.94388416,18.74066734,-12.01320571
+cross_regional_matched,Random Forest,Sudbury,271,13.65721993,20.22065109,-12.40589748
+cross_regional_matched,Random Forest,Thunder Bay,271,17.57920873,23.25407474,-16.44944097
+cross_regional_matched,Random Forest,Timmins,271,19.75723535,25.45760029,-19.44102584
+cross_regional_matched,Random Forest,Toronto East/Est,271,14.10683541,19.99024764,-13.28687075
+cross_regional_matched,Random Forest,Toronto West/Ouest,271,14.4657958,20.31396186,-13.68335301
+cross_regional_matched,Random Forest,Windsor,271,13.50990315,19.39487635,-12.63914113
+ontario_only_matched,Gradient Boosting,Kenora,271,21.18506002,27.07538394,-20.86651783
+ontario_only_matched,Gradient Boosting,London,271,15.16345814,20.82830819,-14.43558842
+ontario_only_matched,Gradient Boosting,North Bay,271,16.30118688,22.18029485,-15.37373749
+ontario_only_matched,Gradient Boosting,Ottawa,271,14.35844927,19.97553965,-13.64988848
+ontario_only_matched,Gradient Boosting,Parry Sound,271,14.13225347,20.15373992,-13.64850186
+ontario_only_matched,Gradient Boosting,Peterborough,271,11.44730502,16.83168253,-9.807679296
+ontario_only_matched,Gradient Boosting,Sault Saint Marie,271,14.02375614,19.57011664,-13.62272623
+ontario_only_matched,Gradient Boosting,St. Catharine's,271,13.74864128,19.42573374,-12.9590142
+ontario_only_matched,Gradient Boosting,Sudbury,271,14.47652192,20.83508609,-13.36106261
+ontario_only_matched,Gradient Boosting,Thunder Bay,271,18.51634877,24.10241721,-17.51157199
+ontario_only_matched,Gradient Boosting,Timmins,271,20.88439729,26.33981134,-20.61232269
+ontario_only_matched,Gradient Boosting,Toronto East/Est,271,15.02759297,20.73849413,-14.36928697
+ontario_only_matched,Gradient Boosting,Toronto West/Ouest,271,15.38401448,21.05821755,-14.71441117
+ontario_only_matched,Gradient Boosting,Windsor,271,14.35276888,20.10394386,-13.64374532
+ontario_only_matched,Linear Regression,Kenora,271,2.688487485,4.845136849,0.2733358638
+ontario_only_matched,Linear Regression,London,271,4.337456668,6.007289952,-0.5419850045
+ontario_only_matched,Linear Regression,North Bay,271,5.109713626,6.678010785,-0.5763898218
+ontario_only_matched,Linear Regression,Ottawa,271,4.416334101,6.069578032,-0.5376987734
+ontario_only_matched,Linear Regression,Parry Sound,271,3.004071149,4.567952635,0.3172449615
+ontario_only_matched,Linear Regression,Peterborough,271,5.298612078,6.798898208,0.182825121
+ontario_only_matched,Linear Regression,Sault Saint Marie,271,3.103581151,5.28227069,-0.3701202936
+ontario_only_matched,Linear Regression,St. Catharine's,271,4.267843439,6.023882809,0.1779383792
+ontario_only_matched,Linear Regression,Sudbury,271,5.181350061,6.571932166,-0.4149228244
+ontario_only_matched,Linear Regression,Thunder Bay,271,5.393343107,7.724441999,-0.6996726082
+ontario_only_matched,Linear Regression,Timmins,271,2.778154982,4.814286216,-0.4419352946
+ontario_only_matched,Linear Regression,Toronto East/Est,271,4.334050398,5.990002428,-0.5395000982
+ontario_only_matched,Linear Regression,Toronto West/Ouest,271,4.355356511,6.003699076,-0.5555895
+ontario_only_matched,Linear Regression,Windsor,271,4.309008297,5.946843777,-0.4961286907
+ontario_only_matched,Neural Network,Kenora,271,3.679000769,5.93650554,-0.9984126009
+ontario_only_matched,Neural Network,London,271,4.827217325,6.685750931,-1.714172334
+ontario_only_matched,Neural Network,North Bay,271,5.492733506,7.062207984,-1.052277483
+ontario_only_matched,Neural Network,Ottawa,271,4.770343461,6.587125417,-1.216717654
+ontario_only_matched,Neural Network,Parry Sound,271,3.540208885,5.507993066,-1.207808696
+ontario_only_matched,Neural Network,Peterborough,271,5.359417811,7.221830552,-1.422919065
+ontario_only_matched,Neural Network,Sault Saint Marie,271,3.754459251,5.944700063,-0.6351738448
+ontario_only_matched,Neural Network,St. Catharine's,271,4.643715337,6.591935464,-1.121913835
+ontario_only_matched,Neural Network,Sudbury,271,5.425154579,6.947338954,-0.8095873945
+ontario_only_matched,Neural Network,Thunder Bay,271,5.820241386,8.201299124,-2.070897628
+ontario_only_matched,Neural Network,Timmins,271,3.626287637,5.661596666,-1.185339156
+ontario_only_matched,Neural Network,Toronto East/Est,271,4.795830196,6.61969073,-1.409316517
+ontario_only_matched,Neural Network,Toronto West/Ouest,271,4.792624395,6.628473085,-1.366332843
+ontario_only_matched,Neural Network,Windsor,271,4.723097999,6.588076317,-1.472484427
+ontario_only_matched,Persistence,Kenora,271,2.41402214,4.9200171,0.007380073801
+ontario_only_matched,Persistence,London,271,4.400369004,6.038129155,-0.04464944649
+ontario_only_matched,Persistence,North Bay,271,5.297416974,6.765530173,0.009594095941
+ontario_only_matched,Persistence,Ottawa,271,4.490774908,6.116326225,-0.01992619926
+ontario_only_matched,Persistence,Parry Sound,271,2.886715867,4.637640799,-0.007749077491
+ontario_only_matched,Persistence,Peterborough,271,5.368265683,6.887777291,0.01180811808
+ontario_only_matched,Persistence,Sault Saint Marie,271,3.132103321,5.266443236,-0.00147601476
+ontario_only_matched,Persistence,St. Catharine's,271,4.359778598,6.081382271,-0.02103321033
+ontario_only_matched,Persistence,Sudbury,271,5.238376384,6.628942467,0.09372693727
+ontario_only_matched,Persistence,Thunder Bay,271,5.602583026,7.798105078,0.01808118081
+ontario_only_matched,Persistence,Timmins,271,2.797416974,4.833848215,-0.04169741697
+ontario_only_matched,Persistence,Toronto East/Est,271,4.411439114,6.033837549,-0.03800738007
+ontario_only_matched,Persistence,Toronto West/Ouest,271,4.445756458,6.055207268,-0.03542435424
+ontario_only_matched,Persistence,Windsor,271,4.362361624,5.990712369,-0.03542435424
+ontario_only_matched,Random Forest,Kenora,271,19.42389847,25.43752851,-18.97808544
+ontario_only_matched,Random Forest,London,271,13.67819471,19.52739102,-12.75992904
+ontario_only_matched,Random Forest,North Bay,271,14.77457714,20.87182976,-13.63436615
+ontario_only_matched,Random Forest,Ottawa,271,12.99944177,18.72936767,-11.99846617
+ontario_only_matched,Random Forest,Parry Sound,271,12.60926161,18.8908437,-11.91185545
+ontario_only_matched,Random Forest,Peterborough,271,10.73786641,15.91781163,-8.661589782
+ontario_only_matched,Random Forest,Sault Saint Marie,271,12.41785597,18.26769456,-11.79099434
+ontario_only_matched,Random Forest,St. Catharine's,271,12.48632205,18.22746361,-11.41363137
+ontario_only_matched,Random Forest,Sudbury,271,13.20100842,19.72758605,-11.76098521
+ontario_only_matched,Random Forest,Thunder Bay,271,16.92453075,22.65573025,-15.75832186
+ontario_only_matched,Random Forest,Timmins,271,18.97287407,24.7298209,-18.628265
+ontario_only_matched,Random Forest,Toronto East/Est,271,13.52769634,19.4378899,-12.61780276
+ontario_only_matched,Random Forest,Toronto West/Ouest,271,13.88574351,19.75754514,-12.98099417
+ontario_only_matched,Random Forest,Windsor,271,12.98268919,18.85335956,-12.00153253

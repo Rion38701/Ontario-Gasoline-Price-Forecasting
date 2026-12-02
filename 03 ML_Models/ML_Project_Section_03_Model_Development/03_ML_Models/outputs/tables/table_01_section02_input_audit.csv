@@ -1,0 +1,7 @@
+Variant,Split,Observations,Ontario_markets,Distinct_target_weeks,First_target_week,Last_target_week
+ontario_only_matched,train,12538,10,1258,1992-06-22,2016-07-25
+ontario_only_matched,validation,2962,14,269,2016-08-01,2021-09-20
+ontario_only_matched,test,3794,14,271,2021-09-27,2026-11-30
+cross_regional_matched,train,12538,10,1258,1992-06-22,2016-07-25
+cross_regional_matched,validation,2962,14,269,2016-08-01,2021-09-20
+cross_regional_matched,test,3794,14,271,2021-09-27,2026-11-30

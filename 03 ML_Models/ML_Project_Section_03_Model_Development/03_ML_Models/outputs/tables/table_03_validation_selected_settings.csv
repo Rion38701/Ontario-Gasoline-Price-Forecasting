@@ -1,0 +1,9 @@
+Variant,Family,Setting,Training_seconds,Validation_rows,MAE,RMSE,R2,Bias
+cross_regional_matched,Gradient Boosting,moderate_regularization,0.6624383,2962,2.74161055,3.836975887,0.9255612339,-0.9763205008
+cross_regional_matched,Linear Regression,standard,0.06380419998,2962,2.61121274,3.717310443,0.9301319392,-0.792411612
+cross_regional_matched,Neural Network,single_hidden_layer,1.8537122,2962,2.83370167,3.946778831,0.921239837,-0.3468450141
+cross_regional_matched,Random Forest,moderate_depth,5.1903369,2962,2.681428523,3.77260898,0.9280377698,-0.7037462076
+ontario_only_matched,Gradient Boosting,moderate_regularization,0.5284426,2962,2.641205379,3.760961377,0.9284814381,-0.3397805996
+ontario_only_matched,Linear Regression,standard,0.1131275,2962,2.530359687,3.676371335,0.9316623928,-0.3444042363
+ontario_only_matched,Neural Network,single_hidden_layer,1.4952228,2962,2.709515855,3.859305841,0.9246922938,-0.7082311325
+ontario_only_matched,Random Forest,moderate_depth,2.2355678,2962,2.745300952,3.818830615,0.9262636193,-0.3875557736

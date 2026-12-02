@@ -1,0 +1,11 @@
+Variant,Family,Setting,Test_rows,Training_seconds,MAE,RMSE,R2,Bias
+ontario_only_matched,Persistence,current_week_price,3794,0,4.229098577,6.062743455,0.8955844376,-0.007485503426
+ontario_only_matched,Gradient Boosting,moderate_regularization,3794,0.5203812,15.64298247,21.53771622,-0.3177291396,-14.89828961
+ontario_only_matched,Linear Regression,standard,3794,0.0356994,4.184097361,6.009536326,0.8974091145,-0.3016141846
+ontario_only_matched,Neural Network,single_hidden_layer,3794,1.4611686,4.660738038,6.618332092,0.8755703271,-1.263096677
+ontario_only_matched,Random Forest,moderate_depth,3794,2.6225971,14.18728289,20.22845286,-0.1623908548,-13.20691566
+cross_regional_matched,Persistence,current_week_price,3794,0,4.229098577,6.062743455,0.8955844376,-0.007485503426
+cross_regional_matched,Gradient Boosting,moderate_regularization,3794,0.6972712,15.81672632,21.73985732,-0.3425801679,-14.93410446
+cross_regional_matched,Linear Regression,standard,3794,0.0592894,4.14908812,5.924425273,0.9002944575,-0.5627087516
+cross_regional_matched,Neural Network,single_hidden_layer,3794,2.8276688,6.055515596,8.20343274,0.8088307254,-4.730246183
+cross_regional_matched,Random Forest,moderate_depth,3794,5.9738388,14.76522726,20.80861922,-0.2300234044,-13.89659061
