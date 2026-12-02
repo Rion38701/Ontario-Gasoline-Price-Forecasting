@@ -1,0 +1,4 @@
+Study,Contrast,Reference,Extended,Reference_family,Extended_family,N_market_weeks,Reference_MAE,Extended_MAE,MAE_Reduction,N_weeks,Weekly_Mean_Improvement,CI_Lower,CI_Upper,Approx_P_value,Status,Holm_Approx_P
+Section 04,U.S. regional inputs,Ontario only,Ontario + US,,,252,6.239240547,7.456705897,-1.217465349,18,-1.217465349,,,,exploratory_only_previously_reviewed_test_period,
+Section 04,GDELT metadata,Ontario + US,Ontario + US + GKG,,,252,7.456705897,7.33770337,0.1190025268,18,0.1190025268,,,,exploratory_only_previously_reviewed_test_period,
+Section 04,LLM-derived event annotations,Ontario + US + GKG,Ontario + US + GKG + LLM,,,252,7.33770337,7.33770337,0,18,0,,,,exploratory_only_sparse_llm_coverage_and_reviewed_test,

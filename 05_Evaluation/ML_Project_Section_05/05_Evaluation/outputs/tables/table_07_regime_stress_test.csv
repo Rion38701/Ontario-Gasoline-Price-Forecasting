@@ -1,0 +1,5 @@
+Family,Regime,Train_Derived_90thPercentile_Threshold,N_market_weeks,MAE,RMSE
+Linear Regression,High realized price movement,4.8,1240,8.502239827,9.693146052
+Linear Regression,Other weeks,4.8,2554,2.035576719,2.553892395
+Persistence,High realized price movement,4.8,1240,9.072983871,10.05238176
+Persistence,Other weeks,4.8,2554,1.877329679,2.354043989

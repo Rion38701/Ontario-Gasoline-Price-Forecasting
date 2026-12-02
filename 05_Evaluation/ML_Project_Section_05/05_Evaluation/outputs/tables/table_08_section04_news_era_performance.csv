@@ -1,0 +1,6 @@
+Study,Variant,Family,N_market_weeks,N_weeks,MAE,RMSE,R2,Signed_Bias,P90_AbsoluteError
+Section 04,Ontario + US,validation_selected_family,252,18,7.456705897,8.985975359,0.5685901438,3.306710083,13.56216743
+Section 04,Ontario + US + GKG,validation_selected_family,252,18,7.33770337,8.865600517,0.5800709374,3.055264168,13.60420328
+Section 04,Ontario + US + GKG + LLM,validation_selected_family,252,18,7.33770337,8.865600517,0.5800709374,3.055264168,13.60420328
+Section 04,Ontario only,validation_selected_family,252,18,6.239240547,8.238764585,0.6373532387,1.858677566,13.37158442
+Section 04,Persistence,validation_selected_family,252,18,5.630555556,7.430548806,0.7050140044,1.932142857,11.09

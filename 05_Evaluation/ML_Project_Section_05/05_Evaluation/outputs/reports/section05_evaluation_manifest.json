@@ -1,0 +1,115 @@
+{
+  "study": "A News-Augmented Hybrid Machine Learning Framework for Regional Gasoline Price Forecasting",
+  "section": "05 \u2014 Performance Evaluation, Statistical Validation and Regional Audit",
+  "researchers": [
+    "Rion Rodrigues",
+    "Daud Adhami"
+  ],
+  "course": "MENG-4040-0NA",
+  "professor": "Weijing Ma",
+  "configuration": {
+    "random_state": 42,
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_weeks": 4,
+    "minimum_bootstrap_weeks": 8,
+    "interval_level": 0.95,
+    "low_llm_coverage_threshold": 0.25,
+    "minimum_llm_covered_test_weeks": 8,
+    "extreme_week_threshold_quantile": 0.9,
+    "research_cutoff": "2026-11-30"
+  },
+  "source_files": [
+    {
+      "logical_name": "s03_predictions",
+      "relative_path": "03 ML_Models/ML_Project_Section_03_Model_Development/03_ML_Models/outputs/predictions/holdout_test_predictions.csv",
+      "sha256": "96d2a5d6022bf93d1b221ff00498fd9d58bdc2760297b6d5da014017cabb6eb1"
+    },
+    {
+      "logical_name": "s03_validation",
+      "relative_path": "03 ML_Models/ML_Project_Section_03_Model_Development/03_ML_Models/outputs/tables/table_03_validation_selected_settings.csv",
+      "sha256": "9dc6d011b92848d80353654248dff0d19fc19ba42d4abf5efedf37efd45ec063"
+    },
+    {
+      "logical_name": "s03_holdout_table",
+      "relative_path": "03 ML_Models/ML_Project_Section_03_Model_Development/03_ML_Models/outputs/tables/table_04_holdout_test_metrics.csv",
+      "sha256": "ef21152ac32154b22e508ca3293b635afeb9fd4abf24e3026a725900cbf04ddc"
+    },
+    {
+      "logical_name": "s04_predictions",
+      "relative_path": "04_LLM_News_Integration/ML_Project_Section_04_LLM_News_Hybrid/04_LLM_News_Integration/outputs/predictions/matched_news_era_predictions.csv",
+      "sha256": "6c4660646481c4881b7e222c218c07759b2b3471fe046cb1118af5074a33138b"
+    },
+    {
+      "logical_name": "s04_news_features",
+      "relative_path": "04_LLM_News_Integration/ML_Project_Section_04_LLM_News_Hybrid/04_LLM_News_Integration/data/processed/news_weekly_features.csv",
+      "sha256": "a4a283fadd2d448423716662fa41db86ef04e88c53e50ef4b0dc53d9be380eba"
+    },
+    {
+      "logical_name": "s04_llm_labels",
+      "relative_path": "04_LLM_News_Integration/ML_Project_Section_04_LLM_News_Hybrid/04_LLM_News_Integration/data/processed/llm_extracted_headlines_v3.csv",
+      "sha256": "64908df748bfd9fc13f35309f25ea859f83a3d96d82acffdc237786ac995d772"
+    },
+    {
+      "logical_name": "s04_sampling_manifest",
+      "relative_path": "04_LLM_News_Integration/ML_Project_Section_04_LLM_News_Hybrid/04_LLM_News_Integration/outputs/reports/section04_llm_sampling_manifest_v3.json",
+      "sha256": "8d998047a1aa488b76f9b40cd47a427f41dab6de10e702dcfc3365c7fee7c268"
+    },
+    {
+      "logical_name": "s04_gdelt_coverage",
+      "relative_path": "04_LLM_News_Integration/ML_Project_Section_04_LLM_News_Hybrid/04_LLM_News_Integration/outputs/tables/table_01_gdelt_sampling_coverage.csv",
+      "sha256": "072e712801e85ec4245615dd245601b382e5bdf04718bdc86add76ac40b2cd4d"
+    },
+    {
+      "logical_name": "s02_train",
+      "relative_path": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/cross_regional_matched_train.csv",
+      "sha256": "480289a92cd93a92aaf4af54f70611bf33c9fa6f6bb9a8918ffa71b170bfb49f"
+    },
+    {
+      "logical_name": "s02_test",
+      "relative_path": "02 Pre-Processing/Section_02_Preprocessing_Feature_Engineering/02_Preprocessing/data/model_ready/cross_regional_matched_test.csv",
+      "sha256": "817749401b810a3d807bc1ed8798c25b3012ca864d370b056fe5724a27760c12"
+    }
+  ],
+  "analysis_availability": {
+    "Section_03": "complete_from_recorded_predictions",
+    "Section_04": "complete_from_recorded_predictions",
+    "LLM_evidence_coverage": {
+      "Section_04_available": true,
+      "LLM_labels_file_available": true,
+      "Test_origin_weeks": 18,
+      "LLM_labeled_test_weeks": 6,
+      "LLM_test_week_coverage_fraction": 0.3333333333333333,
+      "Total_schema_valid_labels": 24,
+      "Total_attempted_labels": 24,
+      "Distinct_valid_impact_values": 1,
+      "Nonzero_valid_impact_labels": 0,
+      "Sufficient_for_inference": false,
+      "Coverage_note": "Limited news sample: descriptive LLM ablation only; all current-version LLM directional impact labels equal zero"
+    }
+  },
+  "statistical_method": "Section 03: equal-weighted weekly differences, 4-week circular moving-block bootstrap (2000 draws), approximate null-centered p-values and Holm adjustment. Corrected Section 04: descriptive paired MAE contrasts only because the test period was previously inspected; no confirmatory p-values.",
+  "design_note": "Section 03 and Section 04 use non-identical historical test windows; their MAE values are not directly comparable.",
+  "outputs": [
+    "outputs/tables/table_01_section03_holdout_performance.csv",
+    "outputs/tables/table_02_section03_us_ablation_bootstrap.csv",
+    "outputs/tables/table_03_section03_vs_persistence.csv",
+    "outputs/tables/table_04_market_level_error_audit.csv",
+    "outputs/tables/table_05_market_disparity_summary.csv",
+    "outputs/tables/table_06_largest_forecast_errors.csv",
+    "outputs/tables/table_07_regime_stress_test.csv",
+    "outputs/tables/table_08_section04_news_era_performance.csv",
+    "outputs/tables/table_09_news_era_ablation_bootstrap.csv"
+  ],
+  "figures": [
+    "outputs/figures/figure_01_holdout_mae.png",
+    "outputs/figures/figure_02_us_ablation_ci.png",
+    "outputs/figures/figure_03_city_mae.png",
+    "outputs/figures/figure_04_actual_vs_predicted.png",
+    "outputs/figures/figure_05_news_era_ablation.png"
+  ],
+  "environment": {
+    "python": "3.12.4",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4"
+  }
+}
